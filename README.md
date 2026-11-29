@@ -59,7 +59,8 @@ A model that frequently predicts approval could achieve reasonable accuracy whil
 
 ### 2. Numerical Feature Distribution Analysis
 
-![Patient Age Distribution](screenshots/patient_age_distribution.png)
+<img width="707" height="582" alt="image" src="https://github.com/user-attachments/assets/8670f254-7bd4-47bd-abce-38da40bc9d64" />
+
 
 ![Claim Amount Distribution](screenshots/claim_amount_distribution.png)
 
