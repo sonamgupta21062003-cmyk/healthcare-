@@ -171,7 +171,8 @@ These dimensions can support further investigation into claim approval behaviour
 
 ### 5. Correlation Heatmap
 
-![Healthcare Feature Correlation Heatmap](screenshots/healthcare_correlation_heatmap.png)
+<img width="1118" height="860" alt="image" src="https://github.com/user-attachments/assets/a95cff90-792b-41f2-8687-76bae0b9e58a" />
+
 
 **Objective:** Examine linear relationships among numerical and encoded features and investigate their correlations with the target variable.
 
