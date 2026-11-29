@@ -62,7 +62,8 @@ A model that frequently predicts approval could achieve reasonable accuracy whil
 <img width="707" height="582" alt="image" src="https://github.com/user-attachments/assets/8670f254-7bd4-47bd-abce-38da40bc9d64" />
 
 
-![Claim Amount Distribution](screenshots/claim_amount_distribution.png)
+<img width="697" height="547" alt="image" src="https://github.com/user-attachments/assets/b0b4691c-0766-4f85-9cf0-d4cb563e8b7c" />
+
 
 ![Hospital Charges Distribution](screenshots/hospital_charges_distribution.png)
 
