@@ -65,7 +65,8 @@ A model that frequently predicts approval could achieve reasonable accuracy whil
 <img width="697" height="547" alt="image" src="https://github.com/user-attachments/assets/b0b4691c-0766-4f85-9cf0-d4cb563e8b7c" />
 
 
-![Hospital Charges Distribution](screenshots/hospital_charges_distribution.png)
+<img width="756" height="562" alt="image" src="https://github.com/user-attachments/assets/644a13b2-055d-4f5b-9d8f-a58d74fcdb87" />
+
 
 **Objective:** Examine the distribution and spread of numerical variables to understand patient demographics and financial characteristics.
 
