@@ -1,4 +1,4 @@
-# 🏥 Healthcare Insurance Claim Approval Prediction
+# 🏥 Healthcare Insurance Claim Approval Analysis
 
 
 ##  Skills & Technologies
@@ -31,7 +31,8 @@ The analysis covered target-variable distribution, numerical feature distributio
 
 ### 1. Claim Status Distribution
 
-![Claim Status Distribution](screenshots/claim_status_distribution.png)
+<img width="756" height="536" alt="image" src="https://github.com/user-attachments/assets/b9d062e6-29ae-43e5-98de-29da08da6c3a" />
+
 
 **Objective:** Understand the distribution of approved and denied insurance claims and assess the balance of the target variable.
 
