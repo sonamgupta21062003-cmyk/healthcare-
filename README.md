@@ -110,11 +110,8 @@ Patient age also provides demographic context that may be useful when examining 
 
 ### 3. Outlier Detection Using Boxplots
 
-![Patient Age Boxplot](screenshots/patient_age_boxplot.png)
+<img width="812" height="552" alt="image" src="https://github.com/user-attachments/assets/012aa032-3cbd-4de1-9b29-b2c9355279a4" />
 
-![Claim Amount Boxplot](screenshots/claim_amount_boxplot.png)
-
-![Hospital Charges Boxplot](screenshots/hospital_charges_boxplot.png)
 
 **Objective:** Examine numerical variables for potential outliers and understand their spread using interquartile ranges.
 
